@@ -1,0 +1,11 @@
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.LoginForm.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.Properties.Resources.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.ConverterControl.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.FavoritesControl.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.HistoryControl.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.HomeControl.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.Main.resources
+C:\Users\HP\source\repos\CurrencyCoverter\CurrencyCoverter\obj\Debug\CurrencyCoverter.RatesControl.resources
